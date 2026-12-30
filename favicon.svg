@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="PB">
+  <rect width="32" height="32" rx="7" fill="#1f2a24" />
+  <path fill="#fffdf9" fill-rule="evenodd" d="
+    M3 7H9C13 7 15 9 15 13S13 19 9 19H7V25H3Z
+    M7 10.5V15.5H9C12 15.5 12 10.5 9 10.5Z
+  " />
+  <path fill="#f0c08f" fill-rule="evenodd" d="
+    M17 7H23C29 7 30.5 13 26.5 15.5C31 18 30 25 23 25H17Z
+    M21 10.5V14H23C25.5 14 25.5 10.5 23 10.5Z
+    M21 17.5V21.5H23C26.2 21.5 26.2 17.5 23 17.5Z
+  " />
+</svg>
